@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "*.dbclient-js": "javascript",
+        "*.ejs": "html",
+        "*.py": "python",
+        "*.html": "html",
+        "iostream": "cpp",
+        "string": "cpp",
+        "deque": "cpp",
+        "xstring": "cpp",
+        "list": "cpp",
+        "queue": "cpp",
+        "vector": "cpp",
+        "xutility": "cpp"
+    }
+}
